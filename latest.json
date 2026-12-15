@@ -5,10 +5,10 @@
   "minSupportedVersionCode": 1,
   "mandatory": false,
   "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v1.0.0/cinozy-v1.0.0.apk",
-  "sha256": "66e80be0dc3535474cbaf95783d6113e09f776136bd619463622a2731c0caf17",
+  "sha256": "05e56d4e168ea31df28ab0d6da3ef1854b7eb9490145221b46a8df6ee0ff9092",
   "fileSizeBytes": 56809976,
   "releaseNotes": [
     "Initial Cinozy v1.0.0 signed Android beta release"
   ],
-  "publishedAt": "2026-12-15T16:02:27Z"
+  "publishedAt": "2026-12-16T02:51:00Z"
 }
