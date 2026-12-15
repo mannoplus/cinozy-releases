@@ -1,14 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionName": "1.0.0",
-  "versionCode": 1,
+  "versionName": "2.0.1",
+  "versionCode": 5,
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v1.0.0/cinozy-v1.0.0.apk",
-  "sha256": "05e56d4e168ea31df28ab0d6da3ef1854b7eb9490145221b46a8df6ee0ff9092",
-  "fileSizeBytes": 56809976,
-  "releaseNotes": [
-    "Initial Cinozy v1.0.0 signed Android beta release"
-  ],
-  "publishedAt": "2026-12-16T02:51:00Z"
+  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v2.0.1/cinozy-v2.0.1.apk",
+  "sha256": "c2ebdc2cc3a1f7b281930e8e194dfa02a6cda34ae556cc8a18f666b72612892c",
+  "fileSizeBytes": 60380986,
+  "releaseNotes": ["1-Tap Google Sign-In & Cloud Backup","Modal layering & UX polish"],
+  "publishedAt": "2026-12-15T20:48:46Z"
 }
