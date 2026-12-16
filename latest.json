@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionName": "2.0.1",
-  "versionCode": 5,
+  "versionName": "2.2.0",
+  "versionCode": 7,
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v2.0.1/cinozy-v2.0.1.apk",
-  "sha256": "c2ebdc2cc3a1f7b281930e8e194dfa02a6cda34ae556cc8a18f666b72612892c",
-  "fileSizeBytes": 60380986,
-  "releaseNotes": ["1-Tap Google Sign-In & Cloud Backup","Modal layering & UX polish"],
-  "publishedAt": "2026-12-15T20:48:46Z"
+  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v2.2.0/cinozy-v2.2.0.apk",
+  "sha256": "36c4678edce7d4e98930c0e773f8898e800515d521cca8b7e95e47729deadde8",
+  "fileSizeBytes": 61843224,
+  "releaseNotes": ["Localized Discovery Hub, Rich Film Details & Reviews","Play filter presets, motion cards & Community Blind Rank","Daily Streak Freezes, Archive Mode & symmetrical Daily Cut","Cinema DNA friend matching & High-Match Double Features"],
+  "publishedAt": "2026-12-16T06:55:44Z"
 }
