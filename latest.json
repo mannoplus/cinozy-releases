@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "versionName": "2.2.0",
-  "versionCode": 7,
+  "versionName": "2.3.0",
+  "versionCode": 8,
   "minSupportedVersionCode": 1,
   "mandatory": false,
-  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v2.2.0/cinozy-v2.2.0.apk",
-  "sha256": "36c4678edce7d4e98930c0e773f8898e800515d521cca8b7e95e47729deadde8",
-  "fileSizeBytes": 61843224,
-  "releaseNotes": ["Localized Discovery Hub, Rich Film Details & Reviews","Play filter presets, motion cards & Community Blind Rank","Daily Streak Freezes, Archive Mode & symmetrical Daily Cut","Cinema DNA friend matching & High-Match Double Features"],
-  "publishedAt": "2026-12-16T06:55:44Z"
+  "apkUrl": "https://github.com/mannoplus/cinozy-releases/releases/download/v2.3.0/cinozy-v2.3.0.apk",
+  "sha256": "77837c4a9a4d8e1816e046d350f7a6357d067ea0ce9d11db7ab7b8c305a773e2",
+  "fileSizeBytes": 62451252,
+  "releaseNotes": ["Watch Match social matchmaking","Full edge-to-edge moving movie posters","Removed poster info icon & added fixed Close button","Google Sign-In error feedback & UI polish"],
+  "publishedAt": "2026-12-18T19:14:37Z"
 }
